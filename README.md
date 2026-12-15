@@ -32,9 +32,17 @@ Live **earthquakes and click-anywhere weather** on a dark map of the Philippines
 
 A university **program-discovery prototype** that matches students to programs through a personalized fit assessment, graduate success insights, and community reviews. [View project](https://github.com/Arcogm/unicruise)
 
+<a href="https://archipelago-1898.retro-pixel-portfolio.workers.dev"><img src="assets/quest-archipelago.svg" width="100%" alt="Quest 04: Archipelago 1898. Built with TypeScript, React, PixiJS and Vite." /></a>
+
+A single-player **turn-based strategy game** for the browser. In an alternate 1898 the colonial government has collapsed, and three fictional factions compete to decide what the nation becomes: manage resources, move armies, fight tactical grid battles and sign treaties. [Play it in your browser](https://archipelago-1898.retro-pixel-portfolio.workers.dev)
+
+<a href="https://jdcaladiao-portfolio.pages.dev"><img src="assets/quest-portfolio.svg" width="100%" alt="Quest 05: Pixel Portfolio. Built with JavaScript, Cloudflare and Supabase." /></a>
+
+A **monochrome retro pixel-art portfolio** with a private admin dashboard, real project screenshots, a printable CV and an AI chatbot that answers questions about me. It runs for free on Cloudflare Pages and Supabase. [Visit the portfolio](https://jdcaladiao-portfolio.pages.dev)
+
 <a href="https://github.com/Arcogm?tab=repositories"><img src="assets/quest-more.svg" width="100%" alt="More on GitHub: experiments, coursework and works in progress." /></a>
 
-Smaller experiments, coursework, and works in progress, including a monochrome retro pixel-art portfolio built with KV storage and an AI chatbot. [Browse repositories](https://github.com/Arcogm?tab=repositories)
+Smaller experiments, coursework, and works in progress. [Browse repositories](https://github.com/Arcogm?tab=repositories)
 
 ## Random encounters
 

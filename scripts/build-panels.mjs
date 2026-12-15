@@ -95,11 +95,16 @@ const PIN = mirror(['....RRRR', '...RRRRR', '..RRRRRR', '..RRRWWW', '..RRRWWW', 
 const CAP = ['.......SS.......', '.....SSSSSS.....', '...SSSSSSSSSS...', '.SSSSSSSSSSSSSS.', 'SSSSSSSSYYYYYYYY', '.SSSSSSSSSSSSSY.', '...SSSSSSSSSS.Y.', '...sSSSSSSSSs.Y.', '...ssSSSSSSss.Y.', '...sssSSSSsss.Y.', '...ssssssssss.Y.', '...ssssssssss.YY', '....ssssssss..YY', '..............YY', '................', '................'];
 const CHEST = mirror(['........', '...BBBBB', '..BbbbbB', '.BbbbbbB', '.BbbbbbB', '.BBBBBBB', '.YYYYYYY', '.BBBBBYY', '.BbbbbYK', '.BbbbbYK', '.BbbbbYY', '.BbbbbbB', '.BbbbbbB', '.BBBBBBB', '.YY....Y', '........']);
 
+const SHIP = ['.......F........', '.......FFF......', '.......FFFF.....', '.......F........', '...WWWWWWWWW....', '....WWWWWWWW....', '.....WWWWWWW....', '.......M........', '..WWWWWMWWWWWW..', '...WWWWMWWWWW...', '.......M........', 'BBBBBBBBBBBBBBBB', '.BbbbbbbbbbbbbB.', '..BBBBBBBBBBBB..', '~~..~~~..~~~..~~', '.~~~..~~~..~~~..'];
+const CRT = ['.GGGGGGGGGGGGGG.', 'GGKKKKKKKKKKKKGG', 'GKKKKKKKKKKKKKKG', 'GKKWWKKKKKKWWKKG', 'GKKWWKKKKKKWWKKG', 'GKKKKKKKKKKKKKKG', 'GKKKKKKKKKKKKKKG', 'GKKWKKKKKKKKWKKG', 'GKKKWWWWWWWWKKKG', 'GKKKKKKKKKKKKKKG', 'GGKKKKKKKKKKKKGG', '.GGGGGGGGGGGGGG.', '.....GGGGGG..mm.', '....GGGGGGGG.mm.', '...gggggggggg...', '................'];
+
 const QUESTS = [
   { file: 'quest-chemlab', no: '01', name: 'ChemLab AR', line: 'An AR chemistry lab that works offline', tags: ['Unity', 'C#', 'ARCore', 'Blender'], icon: FLASK, colors: { W: C.border, G: '#3df58f', L: '#d6ffe6' } },
   { file: 'quest-phmap', no: '02', name: 'PH Live Map', line: 'Live earthquakes and weather, mapped', tags: ['JavaScript', 'Vite', 'Leaflet'], icon: PIN, colors: { R: C.magenta, W: '#ffffff', C: C.cyan } },
   { file: 'quest-unicruise', no: '03', name: 'UniCruise', line: 'Matches students to university programs', tags: ['HTML', 'CSS', 'JavaScript'], icon: CAP, colors: { S: '#b48cff', s: '#6a3fc4', Y: C.amber } },
-  { file: 'quest-more', no: '??', name: 'More on GitHub', line: 'Experiments, coursework, works in progress', tags: ['JavaScript', 'TypeScript', 'Cloudflare'], icon: CHEST, colors: { B: '#8a4a2a', b: '#c9773f', Y: C.amber, K: C.void } },
+  { file: 'quest-archipelago', no: '04', name: 'Archipelago 1898', line: 'Turn-based strategy in an alternate 1898', tags: ['TypeScript', 'React', 'PixiJS', 'Vite'], icon: SHIP, colors: { F: C.amber, W: C.border, M: '#8a4a2a', B: '#8a4a2a', b: '#c9773f', '~': C.cyan } },
+  { file: 'quest-portfolio', no: '05', name: 'Pixel Portfolio', line: 'Retro pixel-art portfolio with an AI chatbot', tags: ['JavaScript', 'Cloudflare', 'Supabase'], icon: CRT, colors: { G: '#c3cbf2', g: '#6a74b8', K: '#14123a', W: C.cyan, m: C.magenta } },
+  { file: 'quest-more', no: '??', name: 'More on GitHub', line: 'Experiments, coursework, works in progress', tags: ['JavaScript', 'TypeScript', 'PHP'], icon: CHEST, colors: { B: '#8a4a2a', b: '#c9773f', Y: C.amber, K: C.void } },
 ];
 
 function quest({ no, name, line, tags, icon, colors }) {
